@@ -1,0 +1,14 @@
+outputs/
+data/
+pretrain/
+__pycache__/
+*.pyc
+*.pth
+*.pkl
+*.npz
+nohup.out
+run_0704/
+run_final/
+run_lidar*/
+test_lidar*/
+run_camera*/
